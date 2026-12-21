@@ -231,6 +231,6 @@ impl eframe::App for App {
 
         // 1px window border (frameless window)
         ctx.layer_painter(egui::LayerId::new(egui::Order::Foreground, egui::Id::new("border")))
-            .rect_stroke(ctx.screen_rect(), 0.0, egui::Stroke::new(1.0, CARD2));
+            .rect_stroke(ctx.screen_rect(), 0.0, egui::Stroke::new(1.0_f32, CARD2));
     }
 }
