@@ -120,7 +120,7 @@ pub fn dx_presents() -> u64 {
         let mut ti: DWM_TIMING_INFO = std::mem::zeroed();
         ti.cbSize = size_of::<DWM_TIMING_INFO>() as u32;
         if DwmGetCompositionTimingInfo(GetForegroundWindow(), &mut ti) == 0 {
-            ti.cDXPresent
+            ti.cDXPresent as u64
         } else {
             0
         }
